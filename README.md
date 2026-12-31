@@ -12,7 +12,7 @@ Nearby planes on a radar that turns with you, over a map of highways and runways
 *Preview images with made-up flight data.*
 
 ## Install
-**From the Pebble app store:** _link coming soon_
+**From the Pebble app store:** [_link ](https://apps.repebble.com/1cad8bc3b99548918c9338b6)
 
 **From source, using CloudPebble:**
 1. Create a new C project at [cloudpebble.repebble.com](https://cloudpebble.repebble.com).
